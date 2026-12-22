@@ -1,4 +1,4 @@
-# gridnexa-codingagent
+# eve-codingagent
 
 这是一个使用 [Eve](https://eve.dev) 构建的 Coding Agent 项目。
 
